@@ -1,4 +1,4 @@
-The first argument to the mex-function is a string which specififies the function to execute. The following functions are available:
+The first argument to the mex-function is a string which specifies the function to execute. The following functions are available:
 
 * GetVersion
 * Open
