@@ -33,3 +33,11 @@ The specified file (second argument) is opened, and a handle for the document is
 Read the specified subblock and get the (uncompressed) bitmap.
 
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsubblockbitmap_sample.PNG)
+
+## GetInfo
+
+Get information about the specified CZI-document. A struct is returned.
+
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo1_sample.PNG)
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo2_sample.PNG)
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo3_sample.PNG)
