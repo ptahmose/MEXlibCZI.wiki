@@ -30,4 +30,6 @@ The specified file (second argument) is opened, and a handle for the document is
 | 1          | integer | The handle (as returned from "Open") |
 | 2          | integer | The subblock number                  |
 
+Read the specified subblock and get the (uncompressed) bitmap.
+
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsubblockbitmap_sample.PNG)
