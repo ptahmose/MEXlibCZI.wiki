@@ -48,3 +48,15 @@ Retrieve scaling information from the specified document. The scaling is given i
 
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getscaling_sample.PNG)
 
+## GetSingleChannelScalingTileComposite
+
+Get a multi-channel composite image from the specified axis-aligned ROI with the specified zoom.
+
+| argument # | type            | comment                              |
+| :--------- | :-------------- | :----------------------------------- |
+| 1          | integer         | The handle (as returned from "Open") |
+| 2          | array of numbers| The coordinates of the ROI           |
+| 3          | string          | The plane coordinate                 |
+| 4          | number          | The zoom                             |
+
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsinglechannelscalingtilecomposite_sample.PNG)
