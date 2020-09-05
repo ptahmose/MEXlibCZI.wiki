@@ -22,3 +22,12 @@ The function returns a struct containing version information. It does not take a
 The specified file (second argument) is opened, and a handle for the document is returned.
 
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/open_sample.PNG)
+
+## GetSubBlockBitmap
+
+| argument # | type    | comment                              |
+| :--------- | :------ | :----------------------------------- |
+| 1          | integer | The handle (as returned from "Open") |
+| 2          | integer | The subblock number                  |
+
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsubblockbitmap_sample.PNG)
