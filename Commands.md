@@ -41,3 +41,10 @@ Get information about the specified CZI-document. A struct is returned.
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo1_sample.PNG)
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo2_sample.PNG)
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo3__sample.PNG)
+
+## GetScaling
+
+Retrieve scaling information from the specified document. The scaling is given in units of µm. If no information is available, the property will have the value of NaN.
+
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getscaling_sample.PNG)
+
