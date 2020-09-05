@@ -40,4 +40,4 @@ Get information about the specified CZI-document. A struct is returned.
 
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo1_sample.PNG)
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo2_sample.PNG)
-![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo3_sample.PNG)
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getinfo3__sample.PNG)
