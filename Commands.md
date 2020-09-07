@@ -80,4 +80,4 @@ zoom is a number between 1 and 0, and the pixel-size of the resulting image will
 | 3          | string          | The plane coordinate                 |
 | 4          | number          | The zoom                             |
 
-![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsinglechannelscalingtilecomposite_sample.PNG)
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getsinglechannelscalingtilecomposite_sample_.PNG)
