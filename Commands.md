@@ -7,8 +7,14 @@ The first argument to the mex-function is a string which specifies the function 
 * GetScaling
 * GetMetadataXml
 * GetSingleChannelScalingTileComposite
+* GetMultiChannelScalingTileComposite
 * Close
 * GetDefaultDisplaySettings
+* GetSubBlock
+* GetInfoFromSubBlock
+* GetBitmapFromSubBlock
+* GetMetadataFromSubBlock
+* ReleaseSubBlock
 
 
 ## GetVersion
@@ -48,9 +54,24 @@ Retrieve scaling information from the specified document. The scaling is given i
 
 ![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getscaling_sample.PNG)
 
-## GetSingleChannelScalingTileComposite
+## GetMultiChannelScalingTileComposite
 
 Get a multi-channel composite image from the specified axis-aligned ROI with the specified zoom.
+
+| argument # | type            | comment                              |
+| :--------- | :-------------- | :----------------------------------- |
+| 1          | integer         | The handle (as returned from "Open") |
+| 2          | array of numbers| The coordinates of the ROI           |
+| 3          | string          | The plane coordinate                 |
+| 4          | number          | The zoom                             |
+
+![CZIGetInfo sample](https://github.com/ptahmose/MEXlibCZI/blob/master/doc/pictures/getmultichannelscalingtilecomposite_sample.PNG)
+
+
+## GetSingleChannelScalingTileComposite
+
+Get a tile-composite for the specified region-of-interest for the specified plane with the specified zoom-factor.
+zoom is a number between 1 and 0, and the pixel-size of the resulting image will be zoom * w and zoom * h.
 
 | argument # | type            | comment                              |
 | :--------- | :-------------- | :----------------------------------- |
